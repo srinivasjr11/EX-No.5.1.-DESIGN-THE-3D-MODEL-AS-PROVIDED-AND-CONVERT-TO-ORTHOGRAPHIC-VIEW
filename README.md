@@ -80,10 +80,12 @@ sketch a Ø20 mm circle at the centre and apply Cut.
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
-<img width="981" height="1058" alt="image" src="https://github.com/user-attachments/assets/8a47eeb1-82ca-43ed-a007-e40c844bf3f4" />
+<img width="842" height="560" alt="image" src="https://github.com/user-attachments/assets/56244058-0e00-46b9-b8e4-529c5235cbd4" />
 
 
-![Uploading image.png…]()
+
+<img width="1219" height="864" alt="image" src="https://github.com/user-attachments/assets/93aae610-6f93-40ed-b5ae-a5327bd44d3e" />
+
 
 
 ## RESULT:
