@@ -12,43 +12,78 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-1.	Open Autodesk Fusion 360 and create a new design.
-2.	Change in the Document Settings to Hybrid Design.
-3.	Select Create Sketch and choose the Top Plane.
-<img width="344" height="427" alt="image" src="https://github.com/user-attachments/assets/063dbd3b-5884-456c-a381-f2edc92df09d" />
 
-4.	Click Rectangle > Two point Rectangle and Draw a rectangle of length 30mm and width 30mm and Click Finish Sketch.
- 
- <img width="406" height="505" alt="image" src="https://github.com/user-attachments/assets/7514fc1b-f878-4083-808b-90271a8d80b2" />
-
-5.	Click Extrude and Select the sketch ,change the operation to a new component and give the extrude distance as 4mm to get the base of the table.
-6.	<img width="302" height="529" alt="image" src="https://github.com/user-attachments/assets/71176433-9812-4225-8ad0-60c5e95bebf6" />
-
-7.	Click Create Sketch and select the front plane.
-8.	Click Rectangle > Two point Rectangle and Draw a rectangle of length 30mm and width 2mm and Click Finish Sketch.
- 
-9.	Click Extrude and Select the sketch ,change the operation to a new component and give the extrude distance as 2mm to get the leg of the table.
-10.	Make the copies of the leg of the table by copy and pasting the component.
-11.	Click Create Sketch and select the bottom surface of the base.
-12.	Draw four rectangles of length 2mm and width 2mm at the corner of the bottom of the base.
-13.	Click Finish Sketch.
-14.	<img width="303" height="372" alt="image" src="https://github.com/user-attachments/assets/9169ed78-946f-42c9-b57f-7831a9b80b7e" />
-
-
-15.	Click Extrude and Select those four squares ,change the operation to a cut and give the extrude distance as 1mm to get the slots on the base of the table.
-16.	Click Assemble > Joint.
-<img width="375" height="469" alt="image" src="https://github.com/user-attachments/assets/52a17aea-e2f2-4c59-a163-eccb0eed2f77" />
+1.	To start, open Autodesk Fusion 360 and create a new design. Select the Top view (XZ Plane) and choose Create Sketch.
+<img width="801" height="573" alt="image" src="https://github.com/user-attachments/assets/84377663-2fa3-48df-9600-7eb62f233962" />
 
  
-17.	Select the surface of the legs and the slots on the base to assemble the components.
+2.	Using the 2-Point Slot tool, draw the slot for the base. With the
+Sketch Dimension tool, set the horizontal distance to 100 mm and the vertical distance to 76 mm.
+
+<img width="788" height="625" alt="image" src="https://github.com/user-attachments/assets/001667c5-9e83-4ae9-8523-2ec48961c96d" />
+
+3.	Sketch R12 circles at the four corner points of the slot and place the Ø10 mm holes inside them. Click Finish Sketch.
+
+
+
+4.	Activate the Extrude tool and select the base proﬁle while leaving the holes unselected. Enter a distance of 15 mm to create the base.
+
+
+
+5.	Begin a new sketch on the upper face. Draw the horizontal diamond-shaped outline, giving its ends a radius of R12 and connecting them to the centre with tangent lines. Click Finish Sketch.
+ 
+ 
+<img width="781" height="659" alt="image" src="https://github.com/user-attachments/assets/3e8b0911-2b6c-4986-a389-97bea105e718" />
+
+
+
+
+
+
+6.	Select Extrude with the Join option and set it to the height shown in the diagram.
+ 
+ 
+<img width="503" height="607" alt="image" src="https://github.com/user-attachments/assets/09cecbb4-5450-463b-80bd-474e289e9f7b" />
+
+
+
+7.	Create a new sketch on the top surface and draw the vertical diamond proﬁle in the same manner. Finish the sketch.
+
+
+
+8.	Using Extrude set to Join, raise the proﬁle to the height indicated in the diagram to form the vertical diamond.
+
+
+
+9.	Use Fillet to apply an R2 radius to the sharp edges and R10 where
+the top view indicates. Select the top face of the middle portion and start a new sketch. At its centre, draw a circle of Ø60 mm, then click Finish Sketch.
+ <img width="981" height="1058" alt="image" src="https://github.com/user-attachments/assets/93764e4d-589b-41dd-be99-d08cb25e96d4" />
+
+ 
+
+10.	Apply Extrude using Join until the overall height reaches 65 mm.
+
+
+
+11.	Start a new sketch on the hub's upper face. Draw a Ø48 mm circle and extrude it with the Cut operation to a depth of 20 mm. Then
+sketch a Ø20 mm circle at the centre and apply Cut.
+ 
+12.	Check all measurements (100 mm, 76 mm, 120 mm total length, 90 mm total width, the Ø60, Ø48, Ø20, Ø12 and Ø10 mm holes, and the 65 mm height), then save the model.
+
+
+
+13.	Switch to the Drawing workspace and create a new drawing that follows the ISO standard. Add the Top, Front, Right Side, and Isometric views.
+
+
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
-<img width="840" height="606" alt="image" src="https://github.com/user-attachments/assets/b7e04dd1-bee7-4be3-af7f-58dbc355edca" />
+<img width="981" height="1058" alt="image" src="https://github.com/user-attachments/assets/8a47eeb1-82ca-43ed-a007-e40c844bf3f4" />
 
-<img width="1211" height="864" alt="image" src="https://github.com/user-attachments/assets/881eaca5-dc79-42fe-86db-501a2931263a" />
+
+![Uploading image.png…]()
 
 
 ## RESULT:
