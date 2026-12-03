@@ -48,7 +48,8 @@ To create orthographic view of given 3D model
 ## OUTPUT
 <img width="840" height="606" alt="image" src="https://github.com/user-attachments/assets/b7e04dd1-bee7-4be3-af7f-58dbc355edca" />
 
-<img width="840" height="606" alt="image" src="https://github.com/user-attachments/assets/b832322d-609b-45d8-8c58-3099332e9de7" />
+<img width="1211" height="864" alt="image" src="https://github.com/user-attachments/assets/881eaca5-dc79-42fe-86db-501a2931263a" />
+
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
